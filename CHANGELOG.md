@@ -12,6 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * **platform:** consolidate duplicate pages, modernize sidebar, enforce tier gating, and align CLI/SDK canonical endpoints ([e2d2d68](https://github.com/Lade007/seamless-ux-studio/commit/e2d2d68404960b9e555cb8af56379cba28ae5bb9))
 
+## [2.4.0](https://github.com/Lade007/seamless-ux-studio/compare/sdk-ruby-vv2.3.0...sdk-ruby/v2.4.0) (2026-12-08)
+
+
+### Features
+
+* **platform:** consolidate duplicate pages, modernize sidebar, enforce tier gating, and align CLI/SDK canonical endpoints ([e2d2d68](https://github.com/Lade007/seamless-ux-studio/commit/e2d2d68404960b9e555cb8af56379cba28ae5bb9))
+
 ## [2.3.0] - 2026-10-13
 
 ### Changed
